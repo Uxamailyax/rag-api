@@ -1,0 +1,12 @@
+# Check all relevant package versions
+pip show sentence-transformers
+pip show huggingface-hub
+pip show transformers
+pip show torch
+
+# See the dependency tree
+pip list | findstr huggingface
+pip list | findstr sentence
+pip list | findstr transformers
+
+
